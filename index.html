@@ -1,0 +1,1549 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>CommentGuard | Facebook & Instagram Moderation Software</title>
+    <link rel="icon" href="./Assets/link-logo.png" type="image/png" />
+
+    <!-- Font-family -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstarp-icon-CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="app.css" />
+  </head>
+  <body>
+    <nav class="bg-slate-700 fixed top-0 left-0 w-full z-50">
+      <div class="max-w-6xl mx-auto flex justify-between items-center p-5">
+        <div>
+          <img src="./Assets/Logo.webp" alt="Logo" class="h-6 w-53" />
+        </div>
+        <div class="lg:hidden block">
+          <div><i class="bi bi-list text-4xl text-gray-50"></i></div>
+        </div>
+        <div class="hidden lg:block">
+          <ul class="flex gap-5 items-center text-white font-semibold">
+            <li>
+              <a href="#" class="px-4 py-2 hover:text-gray-300">Pricing</a>
+            </li>
+            <li>
+              <a href="#" class="px-4 py-2 hover:text-gray-300">Support</a>
+            </li>
+            <li>
+              <a href="#" class="px-4 py-2 hover:text-gray-300">Blog</a>
+            </li>
+            <li>
+              <a href="#" class="px-4 py-2 hover:text-gray-300">Sign In</a>
+            </li>
+            <li>
+              <a
+                href="#"
+                class="px-4 py-2 bg-emerald-500 rounded-md hover:bg-emerald-600"
+              >
+                Start your free trail
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <header class="bg-slate-700 pt-20">
+      <div class="max-w-6xl mx-auto text-center text-white pt-10 px-2">
+        <div
+          class="p-2.5 rounded-3xl bg-slate-800 mx-auto w-fit font-bold sm:text-lg text-sm tracking-tighter mb-2.5"
+        >
+          The #1 comment moderation tool for Facebook & Instagram
+        </div>
+        <div
+          class="xl:text-6xl lg:text-4xl text-3xl font-extrabold leading-[1.2em] mb-2.5"
+        >
+          Moderate comments, automate replies, and drive more sales — with AI ✨
+        </div>
+        <div class="sm:text-xl text-md text-zinc-300 mb-10">
+          Trusted by over 2,250 advertisers and social media experts worldwide.
+        </div>
+
+        <strong
+          class="px-6 py-3 sm:text-xl text-md bg-emerald-500 rounded-md hover:bg-emerald-600 hover:cursor-pointer"
+        >
+          Start your free trail
+        </strong>
+
+        <div class="my-6 text-sm text-zinc-300">
+          Free for 7 days, no credit card required
+        </div>
+        <div class="flex justify-center items-center">
+          <img
+            src="./Assets/header-illustration.webp"
+            alt="header-illustration"
+            class="max-w-full max-h-full"
+          />
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="py-20">
+        <div class="max-w-6xl mx-auto">
+          <div
+            class="text-slate-700 py-1.2 sm:text-3xl text-2xl font-extrabold leading-[1.4em] max-w-2xl mx-auto text-center mb-9"
+          >
+            Why customers rely on our
+            <span class="bg-yellow-100">
+              Facebook & Instagram moderation software
+            </span>
+          </div>
+          <div
+            class="px-4 grid lg:grid-cols-3 lg:grid-rows-2 md:grid-cols-2 md:grid-rows-3 gap-12 mx-1"
+          >
+            <!-- card-1 -->
+            <div class="border border-gray-300 rounded-lg p-3 text-center">
+              <div class="py-2.5">
+                <i class="bi bi-star-fill text-yellow-400"></i>
+                <i class="bi bi-star-fill text-yellow-400"></i>
+                <i class="bi bi-star-fill text-yellow-400"></i>
+                <i class="bi bi-star-fill text-yellow-400"></i>
+                <i class="bi bi-star-fill text-yellow-400"></i>
+              </div>
+              <div class="sm:text-lg text-md leading-[1.78] py-2.5 font-medium">
+                CommentGuard keeping our comments free of spam has
+                <span class="bg-yellow-100 font-semibold">
+                  noticeably increased our ads' conversion rates.
+                </span>
+                It has been an absolute game changer for us.
+              </div>
+              <strong class="pt-3.5 block pb-1.5 text-sm">Eric Smith</strong>
+              <div class="text-xs text-gray-400 pb-1.5">
+                NicheScraper, CopyGenius & AutoShorts
+              </div>
+              <div class="flex justify-center pb-1.5">
+                <img
+                  src="./Assets/profile/Profile(1).webp"
+                  alt="profile"
+                  class="rounded-full size-10"
+                />
+              </div>
+            </div>
+            <!-- card-2 -->
+            <div class="border border-gray-300 rounded-lg p-3 text-center">
+              <div class="py-2.5">
+                <i class="bi bi-star-fill text-yellow-400"></i>
+                <i class="bi bi-star-fill text-yellow-400"></i>
+                <i class="bi bi-star-fill text-yellow-400"></i>
+                <i class="bi bi-star-fill text-yellow-400"></i>
+                <i class="bi bi-star-fill text-yellow-400"></i>
+              </div>
+              <div class="sm:text-lg text-md leading-[1.78] py-2.5 font-medium">
+                It gives me
+                <span class="bg-yellow-100 font-semibold">
+                  peace of mind that our ad or post comments aren't going to be
+                  spammed.
+                </span>
+                Truly, I don't know what small business owners do without it.
+              </div>
+              <strong class="pt-3.5 block pb-1.5 text-sm"
+                >Pamela Fletcher</strong
+              >
+              <div class="text-xs text-gray-400 pb-1.5">The Dizzy Knitter</div>
+              <div class="flex justify-center pb-1.5">
+                <img
+                  src="./Assets/profile/Profile(2).webp"
+                  alt="profile"
+                  class="rounded-full size-10"
+                />
+              </div>
+            </div>
+            <!-- card-3 -->
+            <div class="border border-gray-300 rounded-lg p-3 text-center">
+              <div class="py-2.5">
+                <i class="bi bi-star-fill text-yellow-400"></i>
+                <i class="bi bi-star-fill text-yellow-400"></i>
+                <i class="bi bi-star-fill text-yellow-400"></i>
+                <i class="bi bi-star-fill text-yellow-400"></i>
+                <i class="bi bi-star-fill text-yellow-400"></i>
+              </div>
+              <div class="sm:text-lg text-md leading-[1.78] py-2.5 font-medium">
+                This app has gone from a great idea to
+                <span class="bg-yellow-100 font-semibold">
+                  our go-to platform for monitoring and managing comments.
+                </span>
+                In short, nothing drops through the cracks.
+              </div>
+              <strong class="pt-3.5 block pb-1.5 text-sm">Peter Julian</strong>
+              <div class="text-xs text-gray-400 pb-1.5">BrainSpeak</div>
+              <div class="flex justify-center pb-1.5">
+                <img
+                  src="./Assets/profile/Profile(3).webp"
+                  alt="profile"
+                  class="rounded-full size-10"
+                />
+              </div>
+            </div>
+            <!-- card-4 -->
+            <div class="border border-gray-300 rounded-lg p-3 text-center">
+              <div class="py-2.5">
+                <i class="bi bi-star-fill text-yellow-400"></i>
+                <i class="bi bi-star-fill text-yellow-400"></i>
+                <i class="bi bi-star-fill text-yellow-400"></i>
+                <i class="bi bi-star-fill text-yellow-400"></i>
+                <i class="bi bi-star-fill text-yellow-400"></i>
+              </div>
+              <div class="sm:text-lg text-md leading-[1.78] py-2.5 font-medium">
+                <span class="bg-yellow-100 font-semibold">
+                  Honestly wouldn't know how to manage comments without it.
+                </span>
+                In our market where people are skeptical, being able to monitor
+                and respond quickly is crucial.
+              </div>
+              <strong class="pt-3.5 block pb-1.5 text-sm"
+                >Stef van Vliet</strong
+              >
+              <div class="text-xs text-gray-400 pb-1.5">Rentbird</div>
+              <div class="flex justify-center pb-1.5">
+                <img
+                  src="./Assets/profile/Profile(4).webp"
+                  alt="profile"
+                  class="rounded-full size-10"
+                />
+              </div>
+            </div>
+            <!-- card-5 -->
+            <div class="border border-gray-300 rounded-lg p-3 text-center">
+              <div class="py-2.5">
+                <i class="bi bi-star-fill text-yellow-400"></i>
+                <i class="bi bi-star-fill text-yellow-400"></i>
+                <i class="bi bi-star-fill text-yellow-400"></i>
+                <i class="bi bi-star-fill text-yellow-400"></i>
+                <i class="bi bi-star-fill text-yellow-400"></i>
+              </div>
+              <div class="sm:text-lg text-md leading-[1.78] py-2.5 font-medium">
+                Running thousands of ads it was getting very hard to monitor all
+                of the comments, so this software is
+                <span class="bg-yellow-100 font-semibold">
+                  extremely useful and time saving for our business.
+                </span>
+              </div>
+              <strong class="pt-3.5 block pb-1.5 text-sm"
+                >Patricia Massa</strong
+              >
+              <div class="text-xs text-gray-400 pb-1.5">Mass Inbound</div>
+              <div class="flex justify-center pb-1.5">
+                <img
+                  src="./Assets/profile/Profile(5).webp"
+                  alt="profile"
+                  class="rounded-full size-10"
+                />
+              </div>
+            </div>
+            <!-- card-6 -->
+            <div class="border border-gray-300 rounded-lg p-3 text-center">
+              <div class="py-2.5">
+                <i class="bi bi-star-fill text-yellow-400"></i>
+                <i class="bi bi-star-fill text-yellow-400"></i>
+                <i class="bi bi-star-fill text-yellow-400"></i>
+                <i class="bi bi-star-fill text-yellow-400"></i>
+                <i class="bi bi-star-fill text-yellow-400"></i>
+              </div>
+              <div class="sm:text-lg text-md leading-[1.78] py-2.5 font-medium">
+                CommentGuard has saved so much time for our non profit!
+                <span class="bg-yellow-100 font-semibold">
+                  We are able to now block spammy comments and bots
+                </span>
+                from targeting our supporters.
+              </div>
+              <strong class="pt-3.5 block pb-1.5 text-sm">Cathy Stanley</strong>
+              <div class="text-xs text-gray-400 pb-1.5">Camp Cocker Rescue</div>
+              <div class="flex justify-center pb-1.5">
+                <img
+                  src="./Assets/profile/Profile(6).webp"
+                  alt="profile"
+                  class="rounded-full size-10"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <hr class="border-gray-200" />
+      <section class="py-20 lg:px-0 px-4">
+        <div class="max-w-6xl mx-auto">
+          <div class="flex flex-col gap-4 text-center">
+            <div
+              class="text-slate-700 py-1.2 sm:text-3xl text-2xl font-extrabold leading-[1.4em]"
+            >
+              Effortlessly manage comments at scale
+            </div>
+            <div
+              class="max-w-3xl mx-auto text-center sm:text-xl text-md text-gray-500"
+            >
+              Whether you're responsible for a single page or dozens of ad
+              accounts, our comment moderation software will help you filter,
+              prioritize and reply in a fraction of the time.
+            </div>
+            <strong
+              class="px-6 py-3 sm:text-xl text-md bg-emerald-500 rounded-md text-white mt-3.5 hover:bg-emerald-600 hover:cursor-pointer w-fit mx-auto"
+            >
+              Start your free trail
+            </strong>
+            <div class="text-sm text-gray-400 pb-20">
+              Free for 7 days, no credit card required
+            </div>
+          </div>
+          <!-- section-1 -->
+          <div
+            class="lg:flex items-center justify-between gap-10 max-w-6xl mx-auto mb-10 px-2"
+          >
+            <div class="lg:max-w-md mb-5">
+              <div class="sm:text-3xl text-xl font-black mb-4 text-slate-700">
+                Manage comments at scale, from a single unified inbox
+              </div>
+              <div class="sm:text-lg text-md leading-8 flex flex-row gap-3">
+                <div class="font-extrabold">
+                  <i class="bi bi-check-lg text-2xl text-green-600"></i>
+                </div>
+                <div>
+                  Keep track of all comments you've received on your posts and
+                  ads, in one clear view.
+                </div>
+              </div>
+              <div class="sm:text-lg text-md leading-8 flex flex-row gap-3">
+                <div class="font-extrabold">
+                  <i class="bi bi-check-lg text-2xl text-green-600"></i>
+                </div>
+                <div>
+                  Use smart filters and bulk actions to blaze through your
+                  comments faster than ever.
+                </div>
+              </div>
+              <div class="sm:text-lg text-md leading-8 flex flex-row gap-3">
+                <div class="font-extrabold">
+                  <i class="bi bi-check-lg text-2xl text-green-600"></i>
+                </div>
+                <div>
+                  Seamlessly manage your Facebook and Instagram DMs in our
+                  Messages inbox.
+                </div>
+              </div>
+            </div>
+            <div class="flex-1 rounded-3xl">
+              <img
+                src="./Assets/Image/image-1.png"
+                alt="image"
+                class="w-full h-auto p-10 bg-teal-50 rounded-3xl"
+              />
+            </div>
+          </div>
+          <!-- section-2 -->
+          <div
+            class="lg:flex items-center justify-between flex-row-reverse gap-10 max-w-6xl mx-auto mb-10 px-2"
+          >
+            <div class="lg:max-w-md mb-5">
+              <div class="sm:text-3xl text-xl font-black mb-4 text-slate-700">
+                Automatically hide (or delete) negative comments & spam
+              </div>
+              <div class="sm:text-lg text-md leading-8 flex flex-row gap-3">
+                <div class="font-extrabold">
+                  <i class="bi bi-check-lg text-2xl text-green-600"></i>
+                </div>
+                <div>
+                  AI detects and
+                  <span
+                    class="underline hover:text-green-600 hover:cursor-pointer"
+                    >hides negative comments on Facebook
+                  </span>
+                  and Instagram, in any language.
+                </div>
+              </div>
+              <div class="sm:text-lg text-md leading-8 flex flex-row gap-3">
+                <div class="font-extrabold">
+                  <i class="bi bi-check-lg text-2xl text-green-600"></i>
+                </div>
+                <div>
+                  Use smart filters and bulk actions to blaze through your
+                  comments faster than ever.
+                </div>
+              </div>
+              <div class="sm:text-lg text-md leading-8 flex flex-row gap-3">
+                <div class="font-extrabold">
+                  <i class="bi bi-check-lg text-2xl text-green-600"></i>
+                </div>
+                <div>
+                  Seamlessly manage your Facebook and Instagram DMs in our
+                  Messages inbox.
+                </div>
+              </div>
+            </div>
+            <div class="flex-1 rounded-3xl">
+              <img
+                src="./Assets/Image/image-2.png"
+                alt="image"
+                class="w-full h-auto p-10 bg-teal-50 rounded-3xl"
+              />
+            </div>
+          </div>
+          <!-- section-3 -->
+          <div
+            class="lg:flex items-center justify-between gap-10 max-w-6xl mx-auto mb-10 px-2"
+          >
+            <div class="lg:max-w-md mb-5">
+              <div class="sm:text-3xl text-xl font-black mb-4 text-slate-700">
+                Engage much faster with saved and automated responses
+              </div>
+              <div class="sm:text-lg text-md leading-8 flex flex-row gap-3">
+                <div class="text-lg font-extrabold">
+                  <i class="bi bi-check-lg text-2xl text-green-600"></i>
+                </div>
+                <div>
+                  Use saved replies so you don't have to repeat yourself over
+                  and over again.
+                </div>
+              </div>
+              <div class="sm:text-lg text-md leading-8 flex flex-row gap-3">
+                <div class="font-extrabold">
+                  <i class="bi bi-check-lg text-2xl text-green-600"></i>
+                </div>
+                <div>
+                  Send automated responses (pre-defined or AI-generated) to
+                  comments you receive.
+                </div>
+              </div>
+              <div class="sm:text-lg text-md leading-8 flex flex-row gap-3">
+                <div class="font-extrabold">
+                  <i class="bi bi-check-lg text-2xl text-green-600"></i>
+                </div>
+                <div>
+                  Rotate multiple variations and send with a small delay for a
+                  more authentic feel.
+                </div>
+              </div>
+            </div>
+            <div class="flex-1 rounded-3xl">
+              <img
+                src="./Assets/Image/image-3.png"
+                alt="image"
+                class="w-full h-auto p-10 bg-teal-50 rounded-3xl"
+              />
+            </div>
+          </div>
+          <!-- section-4 -->
+          <div
+            class="lg:flex items-center justify-between flex-row-reverse gap-10 max-w-6xl mx-auto mb-10 px-2"
+          >
+            <div class="lg:max-w-md mb-5">
+              <div class="sm:text-3xl text-xl font-black mb-4 text-slate-700">
+                Train AI agents to generate accurate human-like replies
+              </div>
+              <div class="sm:text-lg text-md leading-8 flex flex-row gap-3">
+                <div class="font-extrabold">
+                  <i class="bi bi-check-lg text-2xl text-green-600"></i>
+                </div>
+                <div>
+                  Share custom information and FAQ's about your brand, products
+                  and services.
+                </div>
+              </div>
+              <div class="sm:text-lg text-md leading-8 flex flex-row gap-3">
+                <div class="font-extrabold">
+                  <i class="bi bi-check-lg text-2xl text-green-600"></i>
+                </div>
+                <div>
+                  Add custom instructions to tweak the responses to your unique
+                  style & voice.
+                </div>
+              </div>
+              <div class="sm:text-lg text-md leading-8 flex flex-row gap-3">
+                <div class="font-extrabold">
+                  <i class="bi bi-check-lg text-2xl text-green-600"></i>
+                </div>
+                <div>
+                  Unlimited AI agents and generated replies are included, even
+                  in our $29/mo plan.
+                </div>
+              </div>
+            </div>
+            <div class="flex-1 rounded-3xl">
+              <img
+                src="./Assets/Image/image-4.png"
+                alt="image"
+                class="w-full h-auto p-10 bg-teal-50 rounded-3xl"
+              />
+            </div>
+          </div>
+          <!-- section-5 -->
+          <div
+            class="lg:flex items-center justify-between gap-10 max-w-6xl mx-auto mb-10 px-2"
+          >
+            <div class="lg:max-w-md mb-5">
+              <div class="sm:text-3xl text-xl font-black mb-4 text-slate-700">
+                Safely collaborate with others, without risking your account
+              </div>
+              <div class="sm:text-lg text-md leading-8 flex flex-row gap-3">
+                <div class="font-extrabold">
+                  <i class="bi bi-check-lg text-2xl text-green-600"></i>
+                </div>
+                <div>
+                  Never have to share passwords with your clients, VA's or team
+                  members again.
+                </div>
+              </div>
+              <div class="sm:text-lg text-md leading-8 flex flex-row gap-3">
+                <div class="font-extrabold">
+                  <i class="bi bi-check-lg text-2xl text-green-600"></i>
+                </div>
+                <div>
+                  Give full or limited access to others, so they can respond on
+                  behalf of your pages.
+                </div>
+              </div>
+              <div class="sm:text-lg text-md leading-8 flex flex-row gap-3">
+                <div class="font-extrabold">
+                  <i class="bi bi-check-lg text-2xl text-green-600"></i>
+                </div>
+                <div>
+                  Unlimited users are included at no extra cost, so you can add
+                  the whole team.
+                </div>
+              </div>
+            </div>
+            <div class="flex-1 rounded-3xl">
+              <img
+                src="./Assets/Image/image-5.png"
+                alt="image"
+                class="w-full h-auto p-10 bg-teal-50 rounded-3xl"
+              />
+            </div>
+          </div>
+          <!-- section-6 -->
+          <div
+            class="lg:flex items-center justify-between flex-row-reverse gap-10 max-w-6xl mx-auto px-2"
+          >
+            <div class="lg:max-w-md mb-5">
+              <div class="sm:text-3xl text-xl font-black mb-4 text-slate-700">
+                Analytics across all your pages and individual team members
+              </div>
+              <div class="sm:text-lg text-md leading-8 flex flex-row gap-3">
+                <div class="font-extrabold">
+                  <i class="bi bi-check-lg text-2xl text-green-600"></i>
+                </div>
+                <div>
+                  Track total comments, visible, hidden and deleted comments in
+                  one dashboard.
+                </div>
+              </div>
+              <div class="sm:text-lg text-md leading-8 flex flex-row gap-3">
+                <div class="font-extrabold">
+                  <i class="bi bi-check-lg text-2xl text-green-600"></i>
+                </div>
+                <div>
+                  Quantify how many replies came from your automations, agents
+                  and team members.
+                </div>
+              </div>
+              <div class="sm:text-lg text-md leading-8 flex flex-row gap-3">
+                <div class="font-extrabold">
+                  <i class="bi bi-check-lg text-2xl text-green-600"></i>
+                </div>
+                <div>
+                  Monitor productivity and average response times for each
+                  individual team member.
+                </div>
+              </div>
+            </div>
+            <div class="flex-1 rounded-3xl">
+              <img
+                src="./Assets/Image/image-6.png"
+                alt="image"
+                class="w-full h-auto p-10 bg-teal-50 rounded-3xl"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="bg-gray-100 py-20">
+        <div class="max-w-6xl mx-auto text-center">
+          <div
+            class="text-slate-700 py-1.2 sm:text-4xl text-2xl font-extrabold leading-[1.4em] mb-1.5"
+          >
+            Automatically hide harmful comments and spam
+          </div>
+          <div class="sm:text-xl text-md text-gray-500 pb-1.5">
+            Hide all new comments until you have reviewed them or use selected
+            filters.
+          </div>
+
+          <div
+            class="grid lg:grid-cols-3 md:grid-cols-2 gap-12 my-5 items-stretch mx-2"
+          >
+            <!-- card-1 -->
+            <div class="hover:animate-bounce hover:h-10">
+              <div class="p-5 text-left bg-white rounded-xl hover:">
+                <div class="mb-2 text-3xl">
+                  <i class="bi bi-toggle-on text-green-600"></i>
+                </div>
+                <div class="mb-2 sm:text-2xl text-xl font-extrabold">
+                  Profanity
+                  <span class="text-green-600 sm:text-xl text-sm">AI</span>
+                </div>
+                <div class="mb-2 sm:text-lg text-md text-gray-500">
+                  Offensive words, even with the most creative spelling in any
+                  language.
+                </div>
+                <div>
+                  <img
+                    src="./Assets/card-image/profanity.webp"
+                    alt="card-img"
+                    class="mx-auto"
+                  />
+                </div>
+              </div>
+            </div>
+            <!-- card-2 -->
+            <div class="hover:animate-bounce hover:h-10">
+              <div class="p-5 text-left bg-white rounded-xl">
+                <div class="mb-2 text-3xl">
+                  <i class="bi bi-toggle-on text-green-600"></i>
+                </div>
+                <div class="mb-2 sm:text-2xl text-xl font-extrabold">
+                  Negativity
+                  <span class="text-green-600 sm:text-xl text-sm">AI</span>
+                </div>
+                <div class="mb-2 sm:text-lg text-md text-gray-500">
+                  Negative comments that discourage potential buyers, in any
+                  language.
+                </div>
+                <div>
+                  <img
+                    src="./Assets/card-image/negativity.webp"
+                    alt="card-img"
+                    class="mx-auto"
+                  />
+                </div>
+              </div>
+            </div>
+            <!-- card-3 -->
+            <div class="hover:animate-bounce hover:h-10">
+              <div class="p-5 text-left bg-white rounded-xl">
+                <div class="mb-2 text-3xl">
+                  <i class="bi bi-toggle-on text-green-600"></i>
+                </div>
+                <div class="mb-2 sm:text-2xl text-xl font-extrabold">URLs</div>
+                <div class="mb-2 sm:text-lg text-md text-gray-500">
+                  Spammers who try to hijack your ad impressions to lure away
+                  traffic.
+                </div>
+                <div>
+                  <img
+                    src="./Assets/card-image/url-light.webp"
+                    alt="card-img"
+                    class="mx-auto"
+                  />
+                </div>
+              </div>
+            </div>
+            <!-- card-4 -->
+            <div class="hover:animate-bounce hover:h-10">
+              <div class="p-5 text-left bg-white rounded-xl">
+                <div class="mb-2 text-3xl">
+                  <i class="bi bi-toggle-on text-green-600"></i>
+                </div>
+                <div class="mb-2 sm:text-2xl text-xl font-extrabold">
+                  Images
+                </div>
+                <div class="mb-2 sm:text-lg text-md text-gray-500">
+                  Images and GIFs that are often used to circumvent keyword
+                  blacklists.
+                </div>
+                <div>
+                  <img
+                    src="./Assets/card-image/images-light.webp"
+                    alt="card-img"
+                    class="mx-auto"
+                  />
+                </div>
+              </div>
+            </div>
+            <!-- card-5 -->
+            <div class="hover:animate-bounce hover:h-10">
+              <div class="p-5 text-left bg-white rounded-xl">
+                <div class="mb-2 text-3xl">
+                  <i class="bi bi-toggle-on text-green-600"></i>
+                </div>
+                <div class="mb-2 sm:text-2xl text-xl font-extrabold">
+                  Mentions
+                </div>
+                <div class="mb-2 sm:text-lg text-md text-gray-500">
+                  Attempts to tag your crowd to get their attention and slide in
+                  their DM's.
+                </div>
+                <div>
+                  <img
+                    src="./Assets/card-image/mentions.webp"
+                    alt="card-img"
+                    class="mx-auto"
+                  />
+                </div>
+              </div>
+            </div>
+            <!-- card-6 -->
+            <div class="hover:animate-bounce hover:h-10">
+              <div class="p-5 text-left bg-white rounded-xl">
+                <div class="mb-2 text-3xl">
+                  <i class="bi bi-toggle-on text-green-600"></i>
+                </div>
+                <div class="mb-2 sm:text-2xl text-xl font-extrabold">
+                  Emojis
+                </div>
+                <div class="mb-2 sm:text-lg text-md text-gray-500">
+                  Handpicked emojis with a negative underlying sentiment or all
+                  emojis.
+                </div>
+                <div>
+                  <img
+                    src="./Assets/card-image/emojis-light.webp"
+                    alt="card-img"
+                    class="mx-auto"
+                  />
+                </div>
+              </div>
+            </div>
+            <!-- card-7 -->
+            <div class="hover:animate-bounce hover:h-10">
+              <div class="p-5 text-left bg-white rounded-xl">
+                <div class="mb-2 text-3xl">
+                  <i class="bi bi-toggle-on text-green-600"></i>
+                </div>
+                <div class="mb-2 sm:text-2xl text-xl font-extrabold">
+                  Keywords
+                </div>
+                <div class="mb-2 sm:text-lg text-md text-gray-500">
+                  Specific keywords, like mentions of the names of your
+                  competitors.
+                </div>
+                <div>
+                  <img
+                    src="./Assets/card-image/blacklist-light.webp"
+                    alt="card-img"
+                    class="mx-auto"
+                  />
+                </div>
+              </div>
+            </div>
+            <!-- card-8 -->
+            <div class="hover:animate-bounce hover:h-10">
+              <div class="p-5 text-left bg-white rounded-xl">
+                <div class="mb-2 text-3xl">
+                  <i class="bi bi-toggle-on text-green-600"></i>
+                </div>
+                <div class="mb-2 sm:text-2xl text-xl font-extrabold">
+                  Email and phone
+                </div>
+                <div class="mb-2 sm:text-lg text-md text-gray-500">
+                  Just anything that contains an email address or a phone
+                  number.
+                </div>
+                <div>
+                  <img
+                    src="./Assets/card-image/email-phone.webp"
+                    alt="card-img"
+                    class="mx-auto"
+                  />
+                </div>
+              </div>
+            </div>
+            <!-- card-9 -->
+            <div class="h-full hover:animate-bounce hover:h-10">
+              <div class="p-5 text-left bg-white rounded-xl h-full">
+                <div class="mb-2 text-3xl">
+                  <i class="bi bi-toggle-on text-green-600"></i>
+                </div>
+                <div class="mb-2 sm:text-2xl text-xl font-extrabold">
+                  Hide all comments
+                </div>
+                <div class="mb-3 sm:text-lg text-md text-gray-500">
+                  Automatically hide all new comments, within seconds of them
+                  being posted.
+                </div>
+                <div>
+                  <img
+                    src="./Assets/card-image/comments-autohidden.gif"
+                    alt="card-img"
+                    class="mx-auto"
+                  />
+                </div>
+                <div class="text-sm text-gray-500 mt-3">
+                  Unhide them manually after you have
+                  <span class="underline hover:cursor-pointer"
+                    >reviewed & approved comments</span
+                  >, so your comment section looks spotless.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="py-20 text-center">
+        <div class="max-w-6xl mx-auto px-2">
+          <div>
+            <div
+              class="text-slate-700 sm:text-4xl text-2xl font-extrabold leading-[1.4em] mb-2"
+            >
+              Turn your comments into conversions, on auto-pilot
+            </div>
+            <div
+              class="max-w-3xl mx-auto text-center sm:text-xl text-md text-gray-500 mb-6"
+            >
+              Setup an AI agent to reply accurately to comments, without your
+              involvement.
+            </div>
+            <strong
+              class="px-6 py-3 sm:text-xl text-md bg-emerald-500 rounded-md text-white mt-3.5 hover:bg-emerald-600 hover:cursor-pointer w-fit mx-auto"
+            >
+              Start your free trail
+            </strong>
+            <div class="text-sm text-gray-400 pb-20 mt-6">
+              Free for 7 days, no credit card required
+            </div>
+          </div>
+          <div class="mb-15 mx-1">
+            <div class="text-left relative">
+              <div class="font-caveat md:text-2xl text-md pl-5">
+                AI agent replying on auto-pilot
+              </div>
+              <img
+                src="./Assets/section-image/connector.webp"
+                class="text-center absolute top-10 left-25 mx-auto w-28 sm:w-36 md:w-48 lg:w-56"
+              />
+            </div>
+            <div class="w-full">
+              <video autoplay muted loop playsinline class="mx-auto mt-10">
+                <source
+                  src="./Assets/section-image/automated-ai-replies.mp4"
+                  type="video/mp4"
+                />
+                Your browser does not support the video tag.
+              </video>
+            </div>
+          </div>
+          <div
+            class="grid lg:grid-cols-2 lg:grid-rows-2 gap-12 items-stretch mx-2"
+          >
+            <!-- card-1 -->
+            <div class="lg:text-left">
+              <div class="mb-2 text-2xl font-extrabold mb-4">
+                Auto-detect when to engage
+              </div>
+              <div class="mb-3 text-lg text-gray-600 mb-4">
+                Automatically scan and label comments to identify those that
+                need a reply, ensuring no support or sales opportunity slips
+                through.
+              </div>
+              <div class="flex-1 rounded-3xl mb-4">
+                <img
+                  src="./Assets/video-image/image-1.png"
+                  alt="banner"
+                  class="w-full h-auto p-10 bg-teal-50 rounded-3xl"
+                />
+              </div>
+            </div>
+            <!-- card-2 -->
+            <div class="lg:text-left">
+              <div class="mb-2 text-2xl font-extrabold mb-4">
+                Generate context-aware replies
+              </div>
+              <div class="mb-3 text-lg text-gray-600 mb-4">
+                Automatically generate precise, context-aware replies based on
+                your custom knowledge, post or ad content and comment threads.
+              </div>
+              <div class="flex-1 rounded-3xl mb-4">
+                <img
+                  src="./Assets/video-image/image-2.png"
+                  alt="banner"
+                  class="w-full h-auto p-10 bg-teal-50 rounded-3xl"
+                />
+              </div>
+            </div>
+            <!-- card-3 -->
+            <div class="lg:text-left">
+              <div class="mb-2 text-2xl font-extrabold mb-4">
+                Fast responses that feel human
+              </div>
+              <div class="mb-3 text-lg text-gray-600 mb-4">
+                Automatically deliver super-fast replies with a delay to
+                maintain a natural feel and choose a tone of voice to match your
+                brand.
+              </div>
+              <div class="flex-1 rounded-3xl mb-4">
+                <img
+                  src="./Assets/video-image/image-3.png"
+                  alt="banner"
+                  class="w-full h-auto p-10 bg-teal-50 rounded-3xl"
+                />
+              </div>
+            </div>
+            <!-- card-4 -->
+            <div class="lg:text-left">
+              <div class="mb-2 text-2xl font-extrabold mb-4">
+                Train the AI to match your voice
+              </div>
+              <div class="mb-3 text-lg text-gray-600 mb-4">
+                Automatically refine the responses by adding to your knowledge
+                base and instructions, ensuring every reply will feel uniquely
+                yours.
+              </div>
+              <div class="flex-1 rounded-3xl mb-4">
+                <img
+                  src="./Assets/video-image/image-4.png"
+                  alt="banner"
+                  class="w-full h-auto p-10 bg-teal-50 rounded-3xl"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="bg-gray-100 py-20 text-center">
+        <div class="max-w-6xl mx-auto">
+          <div
+            class="text-slate-700 py-1.2 sm:text-4xl text-2xl font-extrabold leading-[1.4em] mb-1.5"
+          >
+            Safely collaborate with your team, VA's and clients
+          </div>
+          <div class="sm:text-xl text-md text-gray-500 pb-10">
+            Never have to give access to your pages again, or worse... share
+            login details!
+          </div>
+          <div class="grid lg:grid-cols-3 gap-12 items-stretch mx-2">
+            <!-- card-01 -->
+            <div class="border border-gray-300 rounded-2xl bg-white px-2 py-6">
+              <div class="my-5">
+                <i class="bi bi-people-fill text-4xl text-green-600"></i>
+              </div>
+              <div class="sm:text-2xl text-xl font-extrabold mb-4">
+                Unlimited users are included at no extra cost
+              </div>
+              <div class="sm:text-lg text-md text-gray-600 mb-4">
+                Invite sub-users into your account, so they can reply to
+                comments on behalf of your page without having access to it.
+              </div>
+              <div class="flex-1 rounded-3xl mb-4">
+                <img
+                  src="./Assets/card-imges-2/image (1).png"
+                  alt="banner"
+                  class="w-full h-auto p-10 bg-teal-50 rounded-3xl"
+                />
+              </div>
+            </div>
+            <!-- card-02 -->
+            <div class="border border-gray-300 rounded-2xl bg-white px-2 py-6">
+              <div class="my-5">
+                <i class="bi bi-person-vcard-fill text-4xl text-green-600"></i>
+              </div>
+              <div class="sm:text-2xl text-xl font-extrabold mb-4">
+                Control access for admins, managers & moderators
+              </div>
+              <div class="sm:text-lg text-md text-gray-600 mb-4">
+                Control access to your comments, moderation settings and
+                account-wide settings with just a few clicks.
+              </div>
+              <div class="flex-1 rounded-3xl mb-4">
+                <img
+                  src="./Assets/card-imges-2/image (3).png"
+                  alt="banner"
+                  class="w-full h-auto p-10 bg-teal-50 rounded-3xl"
+                />
+              </div>
+            </div>
+            <!-- card-03 -->
+            <div class="border border-gray-300 rounded-2xl bg-white px-2 py-6">
+              <div class="my-5">
+                <i
+                  class="bi bi-chat-right-text-fill text-4xl text-green-600"
+                ></i>
+              </div>
+              <div class="sm:text-2xl text-xl font-extrabold mb-4">
+                Give full or limited access to your team and VA's
+              </div>
+              <div class="sm:text-lg text-md text-gray-600 mb-4">
+                Assign users to all or just selected pages in your account so no
+                one gets lost on which comments they should handle.
+              </div>
+              <div class="flex-1 rounded-3xl mb-4">
+                <img
+                  src="./Assets/card-imges-2/image (1).png"
+                  alt="banner"
+                  class="w-full h-auto p-10 bg-teal-50 rounded-3xl"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="py-20">
+        <div class="max-w-6xl mx-auto">
+          <div
+            class="text-slate-700 sm:text-4xl text-2xl font-extrabold leading-[1.4em] text-center mb-20"
+          >
+            More powerful features
+          </div>
+          <div
+            class="grid lg:grid-cols-4 lg:grid-rows-6 md:grid-cols-3 md:grid-rows-8 gap-5 items-stretch text-center mx-2"
+          >
+            <!-- content-1 -->
+            <div>
+              <div class="my-5">
+                <i class="bi bi-translate text-4xl text-green-600"></i>
+              </div>
+              <div class="text-2xl font-extrabold mb-4">Translation</div>
+              <div class="text-lg text-gray-600 mb-4">
+                Translate incoming and outgoing comments to any language.
+              </div>
+            </div>
+            <!-- content-2 -->
+            <div>
+              <div class="my-5">
+                <i class="bi bi-journal-text text-4xl text-green-600"></i>
+              </div>
+              <div class="text-2xl font-extrabold mb-4">Saved replies</div>
+              <div class="text-lg text-gray-600 mb-4">
+                Save time with template replies that you can easily re-use.
+              </div>
+            </div>
+            <!-- content-3 -->
+            <div>
+              <div class="my-5">
+                <i class="bi bi-plus-square-dotted text-4xl text-green-600"></i>
+              </div>
+              <div class="text-2xl font-extrabold mb-4">Bulk actions</div>
+              <div class="text-lg text-gray-600 mb-4">
+                Bulk hide, unhide, like or delete comments with a single click.
+              </div>
+            </div>
+            <!-- content-4 -->
+            <div>
+              <div class="my-5">
+                <i class="bi bi-reply-all-fill text-4xl text-green-600"></i>
+              </div>
+              <div class="text-2xl font-extrabold mb-4">Auto-replies</div>
+              <div class="text-lg text-gray-600 mb-4">
+                Setup
+                <span class="underline hover:cursor-pointer"
+                  >Facebook auto-comments</span
+                >
+                or Instagram auto-comments.
+              </div>
+            </div>
+            <!-- content-5 -->
+            <div>
+              <div class="my-5">
+                <i class="bi bi-box-arrow-right text-4xl text-green-600"></i>
+              </div>
+              <div class="text-2xl font-extrabold mb-4">Exports</div>
+              <div class="text-lg text-gray-600 mb-4">
+                <span class="underline hover:cursor-pointer">
+                  Export and download comments
+                </span>
+                and replies in a CSV file.
+              </div>
+            </div>
+            <!-- content-6 -->
+            <div>
+              <div class="my-5">
+                <i class="bi bi-person-fill-slash text-4xl text-green-600"></i>
+              </div>
+              <div class="text-2xl font-extrabold mb-4">Block users</div>
+              <div class="text-lg text-gray-600 mb-4">
+                Block trolls & repeat offenders from leaving comments again.
+              </div>
+            </div>
+            <!-- content-7 -->
+            <div>
+              <div class="my-5">
+                <i
+                  class="bi bi-chat-right-text-fill text-4xl text-green-600"
+                ></i>
+              </div>
+              <div class="text-2xl font-extrabold mb-4">Messages</div>
+              <div class="text-lg text-gray-600 mb-4">
+                Manage your private messages on Facebook & Instagram.
+              </div>
+            </div>
+            <!-- content-8 -->
+            <div>
+              <div class="my-5">
+                <i
+                  class="bi bi-envelope-exclamation-fill text-4xl text-green-600"
+                ></i>
+              </div>
+              <div class="text-2xl font-extrabold mb-4">Notifications</div>
+              <div class="text-lg text-gray-600 mb-4">
+                Receive a daily email to inform you of new comments in your
+                inbox.
+              </div>
+            </div>
+            <!-- content-9 -->
+            <div>
+              <div class="my-5">
+                <i class="bi bi-trash3 text-4xl text-green-600"></i>
+              </div>
+              <div class="text-2xl font-extrabold mb-4">Auto-delete</div>
+              <div class="text-lg text-gray-600 mb-4">
+                Auto-delete (instead of hide) unwanted comments.
+              </div>
+            </div>
+            <!-- content-10 -->
+            <div>
+              <div class="my-5">
+                <i class="bi bi-person-fill-gear text-4xl text-green-600"></i>
+              </div>
+              <div class="text-2xl font-extrabold mb-4">
+                Tone of voice <span class="text-sm text-green-600"> AI</span>
+              </div>
+              <div class="text-lg text-gray-600 mb-4">
+                Save time with template replies that you can easily re-use.
+              </div>
+            </div>
+            <!-- content-11 -->
+            <div>
+              <div class="my-5">
+                <i class="bi bi-funnel text-4xl text-green-600"></i>
+              </div>
+              <div class="text-2xl font-extrabold mb-4">Filters</div>
+              <div class="text-lg text-gray-600 mb-4">
+                Filter comments by date, visibility, replied status, intent &
+                more.
+              </div>
+            </div>
+            <!-- content-12 -->
+            <div>
+              <div class="my-5">
+                <i class="bi bi-chat-right-dots text-4xl text-green-600"></i>
+              </div>
+              <div class="text-2xl font-extrabold mb-4">Delayed replies</div>
+              <div class="text-lg text-gray-600 mb-4">
+                Set a random or fixed delay to give auto-replies a more natural
+                feel.
+              </div>
+            </div>
+            <!-- content-13 -->
+            <div>
+              <div class="my-5">
+                <i class="bi bi-archive text-4xl text-green-600"></i>
+              </div>
+              <div class="text-2xl font-extrabold mb-4">Posts, ads or both</div>
+              <div class="text-lg text-gray-600 mb-4">
+                Choose to moderate only your posts, only ads, or both.
+              </div>
+            </div>
+            <!-- content-14 -->
+            <div>
+              <div class="my-5">
+                <i class="bi bi-volume-mute text-4xl text-green-600"></i>
+              </div>
+              <div class="text-2xl font-extrabold mb-4">Hide all comments</div>
+              <div class="text-lg text-gray-600 mb-4">
+                <span class="underline hover:cursor-pointer"
+                  >Completely turn off comments on Facebook ads</span
+                >
+                & Instagram ads.
+              </div>
+            </div>
+            <!-- content-15 -->
+            <div>
+              <div class="my-5">
+                <i class="bi bi-stopwatch text-4xl text-green-600"></i>
+              </div>
+              <div class="text-2xl font-extrabold mb-4">Avg. response time</div>
+              <div class="text-lg text-gray-600 mb-4">
+                Track avg. response time for each individual team member.
+              </div>
+            </div>
+            <!-- content-16 -->
+            <div>
+              <div class="my-5">
+                <i class="bi bi-robot text-4xl text-green-600"></i>
+              </div>
+              <div class="text-2xl font-extrabold mb-4">
+                Feedback <span class="text-sm text-green-600"> AI</span>
+              </div>
+              <div class="text-lg text-gray-600 mb-4">
+                Ask AI to improve a generated response with feedback.
+              </div>
+            </div>
+            <!-- content-17 -->
+            <div>
+              <div class="my-5">
+                <i class="bi bi-person-lines-fill text-4xl text-green-600"></i>
+              </div>
+              <div class="text-2xl font-extrabold mb-4">
+                Instructions <span class="text-sm text-green-600"> AI</span>
+              </div>
+              <div class="text-lg text-gray-600 mb-4">
+                Add custom instructions to tailor the AI generated responses.
+              </div>
+            </div>
+            <!-- content-18 -->
+            <div>
+              <div class="my-5">
+                <i class="bi bi-arrow-repeat text-4xl text-green-600"></i>
+              </div>
+              <div class="text-2xl font-extrabold mb-4">Rotated replies</div>
+              <div class="text-lg text-gray-600 mb-4">
+                Create multiple auto-replies that will be sent alternately.
+              </div>
+            </div>
+            <!-- content-19 -->
+            <div>
+              <div class="my-5">
+                <i class="bi bi-card-checklist text-4xl text-green-600"></i>
+              </div>
+              <div class="text-2xl font-extrabold mb-4">Whitelist</div>
+              <div class="text-lg text-gray-600 mb-4">
+                Exclude specific keywords from our auto-moderation filters.
+              </div>
+            </div>
+            <!-- content-20 -->
+            <div>
+              <div class="my-5">
+                <i
+                  class="bi bi-question-octagon-fill text-4xl text-green-600"
+                ></i>
+              </div>
+              <div class="text-2xl font-extrabold mb-4">
+                Knowledge<span class="text-sm text-green-600"> AI</span>
+              </div>
+              <div class="text-lg text-gray-600 mb-4">
+                Add product info and FAQ's so our AI can generate accurate
+                replies.
+              </div>
+            </div>
+            <!-- content-21 -->
+            <div>
+              <div class="my-5">
+                <i class="bi bi-search text-4xl text-green-600"></i>
+              </div>
+              <div class="text-2xl font-extrabold mb-4">Post viewer</div>
+              <div class="text-lg text-gray-600 mb-4">
+                View comments on their post or ad for additional context.
+              </div>
+            </div>
+            <!-- content-22 -->
+            <div>
+              <div class="my-5">
+                <i class="bi bi-incognito text-4xl text-green-600"></i>
+              </div>
+              <div class="text-2xl font-extrabold mb-4">Private replies</div>
+              <div class="text-lg text-gray-600 mb-4">
+                Reply to a comment with a DM or a message sent to Messenger.
+              </div>
+            </div>
+            <!-- content-23 -->
+            <div>
+              <div class="my-5">
+                <i class="bi bi-at text-4xl text-green-600"></i>
+              </div>
+              <div class="text-2xl font-extrabold mb-4">Mentions</div>
+              <div class="text-lg text-gray-600 mb-4">
+                Mention users in replies, so they’ll be notified they’re tagged.
+              </div>
+            </div>
+            <!-- content-24 -->
+            <div>
+              <div class="my-5">
+                <i class="bi bi-pencil-square text-4xl text-green-600"></i>
+              </div>
+              <div class="text-2xl font-extrabold mb-4">Edit replies</div>
+              <div class="text-lg text-gray-600 mb-4">
+                Edit replies you’ve already sent, right from your dashboard.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="bg-gray-100 pt-20 text-center">
+        <div class="max-w-6xl mx-auto px-2">
+          <div
+            class="text-slate-700 sm:text-4xl text-2xl font-extrabold leading-[1.4em] mb-2"
+          >
+            Never miss important comments, even when you’re on the go
+          </div>
+          <div
+            class="max-w-3xl mx-auto text-center sm:text-xl text-md text-gray-500 mb-6"
+          >
+            Enjoy full access to your dashboard from any smartphone, with our
+            responsive web app.
+          </div>
+          <strong
+            class="px-6 py-3 sm:text-xl text-md bg-emerald-500 rounded-md text-white mt-3.5 hover:bg-emerald-600 hover:cursor-pointer w-fit mx-auto"
+          >
+            Start your free trail
+          </strong>
+          <div class="text-sm text-gray-400 lg:pb-20 pb-10 mt-6">
+            Free for 7 days, no credit card required
+          </div>
+          <div class="w-full">
+            <img src="./Assets/mobile.png" class="mx-auto" />
+          </div>
+        </div>
+      </section>
+      <section class="py-20 text-center">
+        <div class="max-w-6xl mx-auto">
+          <div
+            class="text-slate-700 sm:text-4xl text-2xl font-extrabold leading-[1.4em] mb-2"
+          >
+            FAQ
+          </div>
+          <div class="max-w-4xl mx-auto mt-10">
+            <!-- accordian-1 -->
+            <details class="group mb-4 rounded-lg">
+              <summary
+                class="flex justify-between cursor-pointer text-slate-700 p-2 font-semibold hover:bg-slate-200"
+              >
+                <span
+                  >Is this software approved by Facebook and Instagram?</span
+                >
+                <svg
+                  class="w-5 h-5 text-gray-500 transition-transform duration-300 group-open:rotate-180"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M19 9l-7 7-7-7"
+                  />
+                </svg>
+              </summary>
+              <div class="px-4 py-3 text-slate-700 text-left">
+                CommentGuard has been reviewed by the Meta App Review team and
+                was approved, guaranteeing it's fully compliant with all of
+                Meta's policies.
+              </div>
+            </details>
+            <!-- accordian-2 -->
+            <details class="group mb-4 rounded-lg">
+              <summary
+                class="flex justify-between cursor-pointer text-slate-700 p-2 font-semibold hover:bg-slate-200"
+              >
+                <span>Which languages do you support?</span>
+                <svg
+                  class="w-5 h-5 text-gray-500 transition-transform duration-300 group-open:rotate-180"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M19 9l-7 7-7-7"
+                  />
+                </svg>
+              </summary>
+              <div class="px-4 py-3 text-slate-700 text-left">
+                Both our moderation filters and AI generated responses are
+                available in any language.
+              </div>
+            </details>
+            <!-- accordian-3 -->
+            <details class="group mb-4 rounded-lg">
+              <summary
+                class="flex justify-between cursor-pointer text-slate-700 p-2 font-semibold hover:bg-slate-200"
+              >
+                <span>Does this work for Facebook and Instagram ads?</span>
+                <svg
+                  class="w-5 h-5 text-gray-500 transition-transform duration-300 group-open:rotate-180"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M19 9l-7 7-7-7"
+                  />
+                </svg>
+              </summary>
+              <div class="px-4 py-3 text-slate-700 text-left">
+                CommentGuard supports automated moderation of comments on all
+                types of Facebook and Instagram organic and paid content,
+                including: ads, sponsored page posts, stories and reels.
+              </div>
+            </details>
+            <!-- accordian-4 -->
+            <details class="group mb-4 rounded-lg">
+              <summary
+                class="flex justify-between cursor-pointer text-slate-700 p-2 font-semibold hover:bg-slate-200"
+              >
+                <span>How easy is it to integrate with CommentGuard?</span>
+                <svg
+                  class="w-5 h-5 text-gray-500 transition-transform duration-300 group-open:rotate-180"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M19 9l-7 7-7-7"
+                  />
+                </svg>
+              </summary>
+              <div class="px-4 py-3 text-slate-700 text-left">
+                After signing up you'll connect your Facebook account and select
+                the Facebook Pages and Instagram Business Accounts you'd like to
+                use with CommentGuard. This will only take a few clicks.
+              </div>
+            </details>
+            <!-- accordian-5 -->
+            <details class="group mb-4 rounded-lg">
+              <summary
+                class="flex justify-between cursor-pointer text-slate-700 p-2 font-semibold hover:bg-slate-200"
+              >
+                <span>Do you import and process my comment history?</span>
+                <svg
+                  class="w-5 h-5 text-gray-500 transition-transform duration-300 group-open:rotate-180"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M19 9l-7 7-7-7"
+                  />
+                </svg>
+              </summary>
+              <div class="px-4 py-3 text-slate-700 text-left">
+                CommentGuard processes new comments, starting from the moment
+                you add a Facebook or Instagram page to your account. It does
+                not retroactively import and/or process comments that were
+                received before the Facebook or Instagram page was added to our
+                software.
+              </div>
+            </details>
+            <!-- accordian-6 -->
+            <details class="group mb-4 rounded-lg">
+              <summary
+                class="flex justify-between cursor-pointer text-slate-700 p-2 font-semibold hover:bg-slate-200"
+              >
+                <span>Can I hide or delete comments with CommentGuard?</span>
+                <svg
+                  class="w-5 h-5 text-gray-500 transition-transform duration-300 group-open:rotate-180"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M19 9l-7 7-7-7"
+                  />
+                </svg>
+              </summary>
+              <div class="px-4 py-3 text-slate-700 text-left">
+                You can enable our "Hide all comments" setting, which will
+                instruct CommentGuard to automatically hide all new comments
+                within seconds of being posted. This way you're able to review
+                comments and approve them before they'll be publicly visible.
+                Alternatively, you can enable our "Delete mode" which will
+                automatically delete (instead of hide) all comments that are
+                received.
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+      <section class="pt-20 bg-slate-700 text-center">
+        <div class="max-w-6xl mx-auto px-2">
+          <div
+            class="text-slate-700 sm:text-4xl text-2xl font-extrabold leading-[1.4em] mb-2 text-white"
+          >
+            The #1 comment moderation tool for Facebook & Instagram
+          </div>
+          <div
+            class="max-w-3xl mx-auto text-center sm:text-xl text-md text-gray-300 mb-6"
+          >
+            Enjoy full access to your dashboard from any smartphone, with our
+            responsive web app.
+          </div>
+          <strong
+            class="px-6 py-3 sm:text-xl text-md bg-emerald-500 rounded-md text-white mt-3.5 hover:bg-emerald-600 hover:cursor-pointer w-fit mx-auto"
+          >
+            Start your free trail
+          </strong>
+          <div class="text-sm text-gray-400 pb-20 mt-6">
+            Free for 7 days, no credit card required
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="py-20 bg-black">
+      <div class="max-w-6xl mx-auto px-2">
+        <div class="grid sm:grid-cols-3 sm:gap-30 gap-10 mb-5">
+          <div>
+            <img src="./Assets/Logo.webp" alt="Logo" class="h-6 w-53 mb-5" />
+            <div class="text-sm text-gray-300 mb-6 leading-8">
+              CommentGuard is the #1 comment moderation tool for Facebook and
+              Instagram, with auto-replies and AI agents to boost engagement and
+              sales.
+            </div>
+          </div>
+          <div>
+            <p class="text-white text-lg font-bold mb-5">Company</p>
+            <ul class="text-gray-300 text-sm">
+              <li class="mb-3 hover:cursor-pointer">Blog</li>
+              <li class="mb-3 hover:cursor-pointer">Pricing</li>
+              <li class="mb-3 hover:cursor-pointer">Support</li>
+              <li class="mb-3 hover:cursor-pointer">Terms</li>
+              <li class="mb-3 hover:cursor-pointer">Privacy</li>
+            </ul>
+          </div>
+          <div>
+            <p class="text-white text-lg font-bold mb-5">Featured content</p>
+            <ul class="text-gray-300 text-sm">
+              <li class="mb-3 hover:cursor-pointer">Facebook auto-comments</li>
+              <li class="mb-3 hover:cursor-pointer">Hide Facebook comments</li>
+              <li class="mb-3 hover:cursor-pointer">
+                Instagram comment search
+              </li>
+              <li class="mb-3 hover:cursor-pointer">
+                Approve Facebook comments
+              </li>
+              <li class="mb-3 hover:cursor-pointer">
+                Export Facebook comments
+              </li>
+              <li class="mb-3 hover:cursor-pointer">
+                Turn off comments on Facebook ads
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="text-gray-400 text-sm">
+          This website is not a part Meta Platforms, Inc. and is not endorsed by
+          Meta in any way. Facebook™ and Instagram™ are trademarks of Meta
+          Platforms, Inc.
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
